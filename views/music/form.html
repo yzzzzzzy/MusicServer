@@ -1,0 +1,34 @@
+<form id="form" onsubmit="return form(this)">
+    <label>标题</label>
+    <div>
+        <input id="title" class="form-control" />
+    </div>
+    <label>内容</label>
+    <div>
+        <input id="content" class="form-control" />
+    </div>
+    <label>价格</label>
+    <div>
+        <input id="price" type="number" class="form-control" />
+    </div>
+
+
+
+    <label>图片</label>
+    <div>
+        <input id="logo" type="file" onchange="file(this)" class="form-control" />
+    </div>
+
+
+
+    <label>类型</label>
+    <div>
+        <select id="cid" http="/option" class="form-control"></select>
+    </div>
+
+
+    <!--
+    <input id="uid" type="hidden" class="form-control" value=""/>
+    -->
+    <input type="submit" class="btn btn-success" value="保存" />
+</form>
